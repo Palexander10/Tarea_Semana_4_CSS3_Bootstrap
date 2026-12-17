@@ -9,6 +9,12 @@
   --color-borde: #d9e2ec;
 }
 
+html,
+body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
 html {
   scroll-behavior: smooth;
 }
@@ -42,6 +48,8 @@ aside[id] {
   border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: 14px;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+  max-width: 100%;
+  box-sizing: border-box;
 }
 
 /* Títulos y contenedores */
@@ -56,6 +64,8 @@ aside[id] {
   border: 1px solid var(--color-borde);
   border-radius: 12px;
   box-shadow: 0 4px 14px rgba(15, 61, 94, 0.08);
+  max-width: 100%;
+  box-sizing: border-box;
 }
 
 .bg-light-alt {
@@ -98,6 +108,8 @@ aside[id] {
   border-left: 5px solid var(--color-acento);
   border-radius: 10px;
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+  max-width: 100%;
+  box-sizing: border-box;
 }
 
 /* Botones personalizados */
@@ -126,6 +138,10 @@ aside[id] {
 /* Media query para celulares / pantallas pequeñas */
 @media (max-width: 575.98px) {
   body {
+    font-size: 0.95rem;
+  }
+
+  .navbar-brand h1 {
     font-size: 0.95rem;
   }
 

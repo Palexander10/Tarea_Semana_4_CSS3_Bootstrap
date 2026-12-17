@@ -3,111 +3,324 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sistema de Gestión de Inventario | Desarrollo Web - Semana 3</title>
+  <title>Sistema de Gestión de Inventario | Desarrollo Web - Semana 4</title>
+  <!-- Bootstrap 5 CSS vía CDN -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+  <!-- Estilos CSS3 personalizados -->
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header>
-    <h1>Sistema de Gestión de Inventario</h1>
-    <p>Control ágil de existencias, entradas, salidas y reportes para negocios</p>
+  <header class="site-header sticky-top shadow-sm">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#inicio">
+          <h1>Sistema de Gestión de Inventario</h1>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menuPrincipal"
+          aria-controls="menuPrincipal"
+          aria-expanded="false"
+          aria-label="Alternar navegación"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
 
-    <nav aria-label="Navegación principal">
-      <ul>
-        <li><a href="#inicio">Inicio</a></li>
-        <li><a href="#quienes-somos">Quiénes Somos</a></li>
-        <li><a href="#servicios">Servicios o Productos</a></li>
-        <li><a href="#contacto">Contacto</a></li>
-      </ul>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" href="#inicio">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#quienes-somos">Quiénes Somos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#servicios">Servicios o Productos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contacto">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
     </nav>
   </header>
 
   <main>
-    <section id="inicio">
-      <h2>Inicio</h2>
-      <article>
-        <h3>Bienvenido a la plataforma</h3>
-        <p>
-          Esta propuesta web presenta un sistema enfocado en centralizar el inventario diario,
-          reducir errores manuales y ofrecer visibilidad rápida del stock disponible para comercios
-          y emprendimientos.
-        </p>
-      </article>
+    <!-- SECCIÓN INICIO -->
+    <section id="inicio" class="hero-section text-center py-5">
+      <div class="container p-3">
+        <div class="row justify-content-center">
+          <div class="col-lg-9">
+            <article class="p-3 m-3 hero-card">
+              <h2 class="display-6 fw-bold mb-3">Control inteligente de existencias para tu negocio</h2>
+              <p class="lead mb-4">
+                Esta propuesta web presenta un sistema enfocado en centralizar el inventario diario,
+                reducir errores manuales y ofrecer visibilidad rápida del stock disponible para comercios
+                y emprendimientos.
+              </p>
+              <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a href="#servicios" class="btn btn-primary btn-lg custom-btn">Ver Servicios</a>
+                <a href="#contacto" class="btn btn-outline-light btn-lg custom-btn-outline">Solicitar Información</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section id="quienes-somos">
-      <h2>Quiénes Somos</h2>
-      <article>
-        <h3>Nuestra misión y enfoque</h3>
-        <p>
-          Somos un proyecto académico y tecnológico desarrollado en el marco de la asignatura
-          Desarrollo de Aplicaciones Web, orientado a diseñar soluciones digitales claras,
-          accesibles y funcionales para la administración de inventarios. Nuestro propósito es
-          ayudar a pequeños negocios, bodegas y equipos operativos a llevar un registro ordenado
-          de sus productos, movimientos de entrada y salida, niveles mínimos de existencias y
-          trazabilidad básica sin depender de hojas de cálculo dispersas. Creemos que una buena
-          organización de la información reduce pérdidas, agiliza la toma de decisiones cotidianas y
-          facilita el crecimiento sostenible de cualquier emprendimiento. A lo largo de las
-          siguientes etapas del curso, este sitio evolucionará incorporando mejores prácticas de
-          estructura semántica, diseño visual y funcionalidad web interactiva.
-        </p>
-      </article>
+    <!-- SECCIÓN QUIÉNES SOMOS -->
+    <section id="quienes-somos" class="py-5">
+      <div class="container p-3">
+        <h2 class="section-title text-center mb-4">Quiénes Somos</h2>
+        <div class="row align-items-center g-4">
+          <div class="col-lg-7">
+            <article class="content-box p-3 m-3">
+              <h3 class="h4 mb-3">Nuestra misión y enfoque</h3>
+              <p>
+                Somos un proyecto académico y tecnológico desarrollado en el marco de la asignatura
+                Desarrollo de Aplicaciones Web, orientado a diseñar soluciones digitales claras,
+                accesibles y funcionales para la administración de inventarios. Nuestro propósito es
+                ayudar a pequeños negocios, bodegas y equipos operativos a llevar un registro ordenado
+                de sus productos, movimientos de entrada y salida, niveles mínimos de existencias y
+                trazabilidad básica sin depender de hojas de cálculo dispersas. Creemos que una buena
+                organización de la información reduce pérdidas, agiliza la toma de decisiones cotidianas y
+                facilita el crecimiento sostenible de cualquier emprendimiento. A lo largo de las
+                etapas del curso, este sitio ha evolucionado incorporando estructura semántica HTML5,
+                diseño responsivo y componentes modernos de Bootstrap.
+              </p>
+            </article>
+          </div>
 
-      <figure>
-        <img
-          src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=900&q=80"
-          alt="Estanterías de almacén organizadas para control de inventario"
-          width="600"
-        />
-        <figcaption>Organización y control visual de existencias en almacén.</figcaption>
-      </figure>
+          <div class="col-lg-5">
+            <figure class="figure m-3 text-center">
+              <img
+                src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=900&q=80"
+                alt="Estanterías de almacén organizadas para control de inventario"
+                class="img-fluid rounded shadow custom-img"
+              />
+              <figcaption class="figure-caption mt-2">
+                Organización y control visual de existencias en almacén.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section id="servicios">
-      <h2>Servicios o Productos</h2>
-      <article>
-        <h3>Módulos y funciones principales</h3>
-        <ul>
-          <li>Catálogo de productos con código, categoría, unidad y stock actual.</li>
-          <li>Registro de ingresos por compras y salidas por ventas o despachos.</li>
-          <li>Alertas de stock bajo para reposición oportuna de mercadería.</li>
-          <li>Historial de movimientos y reportes resumidos para consulta rápida.</li>
-          <li>Acompañamiento inicial para adaptar la estructura a cada tipo de negocio.</li>
-        </ul>
-      </article>
+    <!-- SECCIÓN SERVICIOS O PRODUCTOS -->
+    <section id="servicios" class="py-5 bg-light-alt">
+      <div class="container p-3">
+        <h2 class="section-title text-center mb-4">Servicios o Productos</h2>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+          <div class="col">
+            <article class="card h-100 service-card p-3">
+              <div class="card-body">
+                <h3 class="card-title h5">Catálogo y Control de Stock</h3>
+                <p class="card-text">
+                  Administración centralizada de productos con código, categoría, unidad de medida y
+                  existencias actualizadas.
+                </p>
+                <ul class="list-unstyled mb-0">
+                  <li>• Registro de ingresos por compras</li>
+                  <li>• Salidas por ventas o despachos</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="col">
+            <article class="card h-100 service-card p-3">
+              <div class="card-body">
+                <h3 class="card-title h5">Alertas y Trazabilidad</h3>
+                <p class="card-text">
+                  Seguimiento oportuno para evitar quiebres de stock y mantener el historial de cada
+                  movimiento.
+                </p>
+                <ul class="list-unstyled mb-0">
+                  <li>• Alertas de stock bajo para reposición</li>
+                  <li>• Historial de movimientos por fecha</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="col">
+            <article class="card h-100 service-card p-3">
+              <div class="card-body">
+                <h3 class="card-title h5">Reportes y Acompañamiento</h3>
+                <p class="card-text">
+                  Resúmenes claros para la toma de decisiones y adaptación inicial según la operación de
+                  cada negocio.
+                </p>
+                <ul class="list-unstyled mb-0">
+                  <li>• Reportes resumidos de consulta rápida</li>
+                  <li>• Acompañamiento inicial de estructura</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <aside aria-label="Información complementaria">
-      <h2>Información Complementaria</h2>
-      <article>
-        <h3>Horario de atención y novedades</h3>
-        <p><strong>Horario de soporte:</strong> Lunes a viernes, de 08:00 a 18:00.</p>
-        <p><strong>Aviso:</strong> Avance de la Unidad 1 (Semana 3) en estructuración semántica HTML5.</p>
-      </article>
+    <!-- INFORMACIÓN COMPLEMENTARIA (ASIDE) -->
+    <aside aria-label="Información complementaria" class="py-4">
+      <div class="container p-3">
+        <div class="row justify-content-center">
+          <div class="col-lg-10">
+            <article class="aside-panel p-3 m-3">
+              <h2 class="h4 mb-3">Información Complementaria</h2>
+              <p class="mb-2">
+                <strong>Horario de atención y soporte:</strong> Lunes a viernes, de 08:00 a 18:00.
+              </p>
+              <p class="mb-0">
+                <strong>Aviso del proyecto:</strong> Avance 4/4 (Semana 4) — Integración de CSS3,
+                diseño responsivo, media queries y componentes de Bootstrap.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
     </aside>
 
-    <section id="contacto">
-      <h2>Contacto</h2>
-      <address>
-        <p><strong>Correo electrónico:</strong> <a href="mailto:contacto@ejemplo-inventario.com">contacto@ejemplo-inventario.com</a></p>
-        <p><strong>Teléfono:</strong> <a href="tel:+593999999999">+593 99 999 9999</a></p>
-        <p><strong>Dirección:</strong> Loja, Ecuador</p>
-      </address>
+    <!-- SECCIÓN CONTACTO -->
+    <section id="contacto" class="py-5">
+      <div class="container p-3">
+        <h2 class="section-title text-center mb-4">Contacto</h2>
+        <div class="row g-4">
+          <!-- Formulario de contacto -->
+          <div class="col-lg-6">
+            <article class="contact-box p-3 m-3">
+              <h3 class="h4 mb-3">Envíanos un mensaje</h3>
+              <form action="#" method="post">
+                <div class="mb-3">
+                  <label for="nombre" class="form-label">Nombre</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="nombre"
+                    name="nombre"
+                    placeholder="Tu nombre completo"
+                    required
+                  />
+                </div>
 
-      <p>
-        <strong>Redes sociales:</strong>
-        <a href="https://github.com/Palexander10" target="_blank" rel="noopener noreferrer">GitHub</a> |
-        <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-      </p>
+                <div class="mb-3">
+                  <label for="correo" class="form-label">Correo electrónico</label>
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="correo"
+                    name="correo"
+                    placeholder="nombre@ejemplo.com"
+                    required
+                  />
+                </div>
 
-      <div>
-        <h3>Video - Gestión de Inventario</h3>
-  <iframe width="560" height="315" src="https://www.youtube.com/embed/9CYuIwNwoTU?si=B7cUE75zWWIqiCCQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div>
+                <div class="mb-3">
+                  <label for="asunto" class="form-label">Asunto</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="asunto"
+                    name="asunto"
+                    placeholder="Consulta sobre el sistema de inventario"
+                    required
+                  />
+                </div>
+
+                <div class="mb-3">
+                  <label for="mensaje" class="form-label">Mensaje</label>
+                  <textarea
+                    class="form-control"
+                    id="mensaje"
+                    name="mensaje"
+                    rows="4"
+                    placeholder="Escribe aquí tu mensaje..."
+                    required
+                  ></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary custom-btn">Enviar mensaje</button>
+              </form>
+            </article>
+          </div>
+
+          <!-- Datos directos, enlaces estilizados y video -->
+          <div class="col-lg-6">
+            <article class="contact-box p-3 m-3">
+              <h3 class="h4 mb-3">Canales directos y redes</h3>
+              <address class="mb-3">
+                <p class="mb-1"><strong>Correo:</strong> contacto@ejemplo-inventario.com</p>
+                <p class="mb-1"><strong>Teléfono:</strong> +593 99 999 9999</p>
+                <p class="mb-0"><strong>Ubicación:</strong> Loja, Ecuador</p>
+              </address>
+
+              <div class="d-flex flex-wrap gap-2 mb-4">
+                <a href="mailto:contacto@ejemplo-inventario.com" class="btn btn-success btn-sm">
+                  Enviar correo
+                </a>
+                <a
+                  href="https://github.com/Palexander10"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-dark btn-sm"
+                >
+                  GitHub
+                </a>
+                <a
+                  href="https://www.linkedin.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline-primary btn-sm"
+                >
+                  LinkedIn
+                </a>
+                <a
+                  href="https://maps.google.com/?q=Loja,Ecuador"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline-secondary btn-sm"
+                >
+                  Ver ubicación
+                </a>
+              </div>
+
+              <div class="ratio ratio-16x9 video-wrapper">
+                <iframe
+                  src="https://www.youtube.com/embed/mBp--uAeMGU?si=pNTDlGy8XdX_iAF-"
+                  title="Video relacionado con gestión de inventario"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </article>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <p>Desarrollado por Pablo Ramón | Desarrollo de Aplicaciones Web | 2026</p>
+  <footer class="site-footer text-center py-4">
+    <div class="container">
+      <p class="mb-0">Desarrollado por Pablo Ramón | Desarrollo de Aplicaciones Web | 2026</p>
+    </div>
   </footer>
+
+  <!-- Bootstrap 5 JS Bundle vía CDN -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+  ></script>
 </body>
 </html>

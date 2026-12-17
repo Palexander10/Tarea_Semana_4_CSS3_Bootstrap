@@ -1,0 +1,149 @@
+/* Variables y tipografía general */
+:root {
+  --color-primario: #0f3d5e;
+  --color-secundario: #1b6ca8;
+  --color-acento: #198754;
+  --color-fondo: #f4f7fa;
+  --color-superficie: #ffffff;
+  --color-texto: #1f2933;
+  --color-borde: #d9e2ec;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  line-height: 1.6;
+}
+
+/* Ajuste para navegación fija con anclas */
+section[id],
+aside[id] {
+  scroll-margin-top: 76px;
+}
+
+.navbar-brand h1 {
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+/* Sección Inicio / Hero */
+.hero-section {
+  background: linear-gradient(135deg, var(--color-primario), var(--color-secundario));
+  color: #ffffff;
+}
+
+.hero-card {
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+}
+
+/* Títulos y contenedores */
+.section-title {
+  color: var(--color-primario);
+  font-weight: 700;
+}
+
+.content-box,
+.contact-box {
+  background-color: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(15, 61, 94, 0.08);
+}
+
+.bg-light-alt {
+  background-color: #eaf0f6;
+}
+
+/* Tarjetas de servicios */
+.service-card {
+  border: 1px solid var(--color-borde);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 22px rgba(15, 61, 94, 0.14);
+}
+
+.service-card .card-title {
+  color: var(--color-primario);
+}
+
+/* Imagen y video */
+.custom-img {
+  border: 3px solid var(--color-borde);
+  max-height: 340px;
+  object-fit: cover;
+}
+
+.video-wrapper {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--color-borde);
+}
+
+/* Panel complementario (aside) */
+.aside-panel {
+  background-color: #e6f4ea;
+  border-left: 5px solid var(--color-acento);
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Botones personalizados */
+.custom-btn {
+  border-radius: 8px;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.custom-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Pie de página */
+.site-footer {
+  background-color: #102a43;
+  color: #f0f4f8;
+}
+
+/* Media query para tablets y pantallas medianas */
+@media (max-width: 991.98px) {
+  .navbar-brand h1 {
+    font-size: 1.05rem;
+  }
+}
+
+/* Media query para celulares / pantallas pequeñas */
+@media (max-width: 575.98px) {
+  body {
+    font-size: 0.95rem;
+  }
+
+  .hero-section {
+    padding-top: 2rem !important;
+    padding-bottom: 2rem !important;
+  }
+
+  .hero-card,
+  .content-box,
+  .contact-box,
+  .aside-panel {
+    margin: 0.5rem !important;
+    padding: 1rem !important;
+  }
+
+  .custom-btn,
+  .custom-btn-outline {
+    width: 100%;
+  }
+}
